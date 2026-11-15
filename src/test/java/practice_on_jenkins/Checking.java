@@ -11,7 +11,7 @@ public class Checking {
 		@Test
 		public void login()
 		{
-			System.out.println("Hlo");
+			System.out.println("Hlojenkinswithgotcameornotchecking");
 		}
 		
 	}
